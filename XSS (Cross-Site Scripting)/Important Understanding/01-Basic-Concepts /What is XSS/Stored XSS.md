@@ -183,3 +183,19 @@ Step	Action
 5️⃣	Payload inject karo
 
 6️⃣	Browser mein test karo
+
+---
+
+Discovery aur testing ke shuruati tareeqe mein Reflected aur Stored XSS mein bohot zyada farq nahi hota. As a pentester, tum dono mein yahi dekhte ho ke:
+ 1. Tumne jo input/unique string (a7x9p3d2 ya xss1234) bheji, woh response mein **wapas aa rahi hai ya nahi**.
+ 2. Agar aa rahi hai, toh **kis context** (HTML body, attribute, JS) mein aa rahi hai aur **encode/filter** ho rahi hai ya nahi.
+Lekin practical testing mein **2–3 ahem farq** hain jinhein yaad rakhna zaroori hai taake kuch miss na ho:
+### 1. Immediate Response vs Baad Mein Kisi Aur Page Par Dikhnа
+ * **Reflected XSS:** Aam taur par usi request ke **foran baad wale response** mein dikh jata hai.
+ * **Stored XSS:** Aksar submit karne ke foran baad usi response mein nahi dikhta — woh database/storage mein save ho jata hai aur **kisi aur page, profile, comment list, ya admin panel** ke response mein nazar aata hai. Is liye Burp mein sirf ek request ka response dekh kar rukna nahi chahiye; doosre pages/views bhi check karne parte hain.
+### 2. Entry Points Aur Out-of-Band Sources
+ * Reflected mein aksar URL parameters, body fields, ya headers dekhte hain.
+ * Stored mein comments, bio/profile, logs, ya **out-of-band** jagahon (jaise email/feed jo app baad mein render karti hai) se bhi data store ho kar kahin aur display ho sakta hai.
+### 3. Exploit / Impact Ka Tareeqa
+ * Testing ka base aik jaisa hone ke bawajood, **Stored XSS** mein attacker ko har victim ko alag se link bhejne ki zaroorat nahi hoti — jo bhi us page ko kholta hai, uspar code chal sakta hai.
+Toh haan, "unique value daalo → response mein dekho kahan aur kaise aa rahi hai → context ke mutabiq payload test karo" — yeh **core testing mindset** dono ke liye aik hi hai, bas Stored mein **exit point** doosri jagah ya doosre user ke view mein mil sakta hai.
