@@ -63,8 +63,6 @@ Aur jab us link par **click** hoga (ya lab mein jo trigger condition hai woh poo
 
 ---
 
-Abhi yeh farq samajh aaya ke **HTML body (`innerHTML`)** ke liye `<img ... onerror=...>` hota hai, aur **link ke `href` attribute** ke liye `javascript:...`?
-
 ### Common Vulnerable DOM Sinks & Payload Structures
 
 | Sink / Target | Kya Kaam Karta Hai (Simple Lafzon Mein) | Payload Structure / Misal |
