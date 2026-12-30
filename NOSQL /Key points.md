@@ -14,15 +14,17 @@
 
 7. `$where` ke andar di gayi string ko MongoDB JS engine evaluate karta hai; `Object.keys(this)[i]` se field names aur `this.field.match()` se values nikalti hain.
 
+8. Relational DBMS woh hoty hain jinn main data tables or columns main rakha jata hai. Non relational DBMS woh hoty hain jahan data tables or columns main nhi hota.
 
-8. NOSQL DBMS nhi balky isky replace main hai. NOSQL main data tables or columns main nhi store hota balky cards or collection main store hota hai.
+9. NoSQL ek DBMS hai, RDBMS nhi yani yahan data SQL tables ki jagah document/key-value/graph model main hota hai. Yani
+documents or collection main.
 
-9. NOSQL main JSON format use hota hai or isi main operators bhi use hoty hain.
+10. NOSQL main MongoDB JSON format use krta hai or isi main operators bhi use hoty hain lekin zaroori nahi ke har NoSQL JSON hi bole (jaise Redis commands) waghaira.
 
-10. NOSQL main MongoDB sub sy zyada common Or yahan bhi iusi ky according sub kuch btaya gya hai.
+11. NOSQL main MongoDB sub sy zyada common or yahan bhi iusi ky according sub kuch btaya gya hai.
 
-11. NOSQL main database ko query SQL language main nhi di jati balky har NoSQL database ka apna query/command tareeqa hota hai jaisy MongoDB ka MQL (MongoDB Query Language).
+12. NOSQL main database ko query SQL language main nhi di jati balky har NoSQL database ka apna query/command tareeqa hota hai jaisy MongoDB ka MQL (MongoDB Query Language).
 
-12. NOSQL main 2 types ki injection hoti hai syntax injection or operator injection. synatax injection SQLi jaisy hoti hai yani query ko break kr ky bahir nikala jata hai. Lekin syntax injection itni easily nhi milti iss liye zyada zor operator injection main diya jata hai.
+13. NOSQL main 2 types ki injection hoti hai syntax injection or operator injection. synatax injection SQLi jaisy hoti hai yani query ko break kr ky bahir nikala jata hai. Lekin syntax injection itni easily nhi milti iss liye zyada zor operator injection main diya jata hai.
 
 
