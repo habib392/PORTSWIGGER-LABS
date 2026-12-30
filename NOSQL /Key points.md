@@ -15,10 +15,14 @@
 7. `$where` ke andar di gayi string ko MongoDB JS engine evaluate karta hai; `Object.keys(this)[i]` se field names aur `this.field.match()` se values nikalti hain.
 
 
-NOSQL DBMS nhi balky isky replace main hai. NOSQL main data tables or columns main nhi store hota balky cards or collection main store hota hai.
+8. NOSQL DBMS nhi balky isky replace main hai. NOSQL main data tables or columns main nhi store hota balky cards or collection main store hota hai.
 
-NOSQL main JSON format use hota hai or isi main operators bhi use hoty hain
+9. NOSQL main JSON format use hota hai or isi main operators bhi use hoty hain.
 
-NOSQL main MongoDB sub sy zyada common Or yahan bhi iusi ky according sub kuch btaya gya hai.
+10. NOSQL main MongoDB sub sy zyada common Or yahan bhi iusi ky according sub kuch btaya gya hai.
 
-NOSQL main database ko query SQL language main nhi di jati balky 
+11. NOSQL main database ko query SQL language main nhi di jati balky har NoSQL database ka apna query/command tareeqa hota hai jaisy MongoDB ka MQL (MongoDB Query Language).
+
+12. NOSQL main 2 types ki injection hoti hai syntax injection or operator injection. synatax injection SQLi jaisy hoti hai yani query ko break kr ky bahir nikala jata hai. Lekin syntax injection itni easily nhi milti iss liye zyada zor operator injection main diya jata hai.
+
+
